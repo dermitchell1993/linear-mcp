@@ -43,6 +43,20 @@ export const SEARCH_ISSUES_QUERY = gql`
           id
           name
         },
+        parent {
+          id
+          identifier
+          title
+          url
+        }
+        children {
+          nodes {
+            id
+            identifier
+            title
+            url
+          }
+        }
         priority
         labels {
           nodes {

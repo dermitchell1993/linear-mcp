@@ -70,6 +70,20 @@ export interface Issue {
   project?: {
     name: string;
   };
+  parent?: {
+    id: string;
+    identifier: string;
+    title: string;
+    url: string;
+  };
+  children?: {
+    nodes: Array<{
+      id: string;
+      identifier: string;
+      title: string;
+      url: string;
+    }>;
+  };
 }
 
 export interface CreateIssueResponse {
